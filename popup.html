@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Pro Image Downloader</h1>
+    <div class="filters">
+      <select id="formatFilter">
+        <option value="all">All Formats</option>
+        <option value="png">PNG</option>
+        <option value="jpg">JPG / JPEG</option>
+        <option value="gif">GIF</option>
+        <option value="svg">SVG</option>
+        <option value="webp">WebP</option>
+        <option value="avif">AVIF</option>
+        <option value="bmp">BMP</option>
+        <option value="ico">ICO</option>
+      </select>
+      <input type="number" id="minWidth" placeholder="Min Width (px)" min="0">
+      <input type="number" id="minHeight" placeholder="Min Height (px)" min="0">
+    </div>
+    <div class="header-actions">
+      <label class="select-all-label">
+        <input type="checkbox" id="selectAll">
+        <span id="selectedCount">Select All</span>
+      </label>
+      <button id="downloadSelected" class="btn btn-primary btn-grow">Download Selected</button>
+    </div>
+  </div>
+
+  <div id="status" class="status">Scanning for images...</div>
+  <div id="imageGrid" class="image-grid"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
